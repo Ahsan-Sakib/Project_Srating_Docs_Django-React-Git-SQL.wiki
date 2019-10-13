@@ -25,4 +25,9 @@ for windows 👍
     path = C:/Program Files/KDiff3/kdiff3.exe
     trustExitCode = false 
 ````
-
+for ubuntu 👍 
+* edit git config file 
+````
+ [mergetool "kdiff3"]
+       cmd = kdiff3 $BASE $LOCAL $REMOTE -o $MERGED
+````
